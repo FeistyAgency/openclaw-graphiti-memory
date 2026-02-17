@@ -1,0 +1,11 @@
+{
+	"name": "openclaw-graphiti",
+	"version": "0.1.0",
+	"description": "Local Graphiti temporal knowledge graph memory plugin for OpenClaw",
+	"openclaw": {
+		"extensions": ["./index.ts"]
+	},
+	"peerDependencies": {
+		"openclaw": "*"
+	}
+}

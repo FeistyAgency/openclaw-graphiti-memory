@@ -1,0 +1,48 @@
+{
+	"id": "openclaw-graphiti",
+	"kind": "memory",
+	"uiHints": {
+		"graphitiUrl": {
+			"label": "Graphiti URL",
+			"placeholder": "http://localhost:8001",
+			"help": "URL of your local Graphiti API server"
+		},
+		"groupId": {
+			"label": "Group ID",
+			"placeholder": "clawdbot-main",
+			"help": "Graphiti group to read/write facts"
+		},
+		"autoRecall": {
+			"label": "Auto-Recall",
+			"help": "Inject relevant temporal facts before every AI turn"
+		},
+		"autoCapture": {
+			"label": "Auto-Capture",
+			"help": "Automatically extract and store facts from conversations"
+		},
+		"maxRecallResults": {
+			"label": "Max Recall Results",
+			"placeholder": "5",
+			"help": "Maximum facts injected per turn",
+			"advanced": true
+		},
+		"debug": {
+			"label": "Debug Logging",
+			"help": "Enable verbose debug logs",
+			"advanced": true
+		}
+	},
+	"configSchema": {
+		"type": "object",
+		"additionalProperties": false,
+		"properties": {
+			"graphitiUrl": { "type": "string" },
+			"groupId": { "type": "string" },
+			"autoRecall": { "type": "boolean" },
+			"autoCapture": { "type": "boolean" },
+			"maxRecallResults": { "type": "number", "minimum": 1, "maximum": 20 },
+			"debug": { "type": "boolean" }
+		},
+		"required": []
+	}
+}
